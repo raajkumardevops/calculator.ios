@@ -1,0 +1,86 @@
+/* RESET */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* CALCULATOR */
+.calculator {
+  width: 320px;
+}
+
+/* DISPLAY */
+.display {
+  color: white;
+  font-size: clamp(36px, 7vw, 64px);
+  text-align: right;
+  padding: 20px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+/* BUTTON GRID */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+/* BUTTON BASE */
+button {
+  height: 70px;
+  border-radius: 50%;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  transition: transform 0.05s ease;
+}
+
+button:active {
+  transform: scale(0.94);
+}
+
+/* BUTTON TYPES */
+.number {
+  background: #333;
+  color: white;
+}
+
+.light {
+  background: #a5a5a5;
+  color: black;
+}
+
+.operator {
+  background: #ff9f0a;
+  color: white;
+}
+
+.operator.active {
+  background: white;
+  color: #ff9f0a;
+}
+
+/* ZERO BUTTON */
+.zero {
+  grid-column: span 2;
+  border-radius: 40px;
+  text-align: left;
+  padding-left: 28px;
+}
+
+/* MOBILE */
+@media (max-width: 400px) {
+  .calculator {
+    width: 280px;
+  }
+}
